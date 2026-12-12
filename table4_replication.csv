@@ -1,0 +1,13 @@
+Sample,Railroads,Railroads,Railroads,Railroads,Industrials and utilities,Industrials and utilities,Industrials and utilities,Industrials and utilities
+Outcome,(1) Tobin's q,(2) Investment rate,(3) Interest rate,(4) Leverage,(5) Tobin's q,(6) Investment rate,(7) Interest rate,(8) Leverage
+θ1: % board underwriting 1913 × post-1920,-0.044**,-0.022***,0.005**,-0.045***,0.066,0.007,-0.011,0.008
+ ,(0.021),(0.008),(0.002),(0.016),(0.079),(0.030),(0.007),(0.024)
+θ2: % board underwriting 1913 × trend,0.0033,0.0007,0.0002,0.0010,0.0055,-0.0032,-0.0002,-0.0040*
+  ,(0.0033),(0.0007),(0.0002),(0.0022),(0.0084),(0.0023),(0.0005),(0.0022)
+log(lagged assets),-0.118**,-0.015,-0.004,0.003,0.072,-0.010,-0.004,-0.009
+   ,(0.053),(0.011),(0.005),(0.029),(0.099),(0.015),(0.004),(0.021)
+Mean of outcome in 1920,0.783,0.032,0.048,0.350,0.719,0.106,0.062,0.208
+Observations,"1,084","1,286","1,475","1,552",976,"1,416","1,021","1,535"
+R²,0.776,0.192,0.465,0.856,0.571,0.227,0.489,0.795
+Outcome-specific control,surplus3,–,interest3,bfdebt3,surplus3,–,"interest3, int3util",bfdebt3
+Firm FE / Year FE,Yes / Yes,Yes / Yes,Yes / Yes,Yes / Yes,Yes / Yes,Yes / Yes,Yes / Yes,Yes / Yes
