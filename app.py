@@ -40,9 +40,9 @@ with col1:
         ["Without the trend control", "Placebo (fake date)", "Partially vs. fully dependent"],
         default=["Without the trend control"])
 
-ext1 = pd.read_csv("data/ext1_no_trend.csv", index_col=0)
-ext2 = pd.read_csv("data/ext2_placebo.csv", index_col=0)
-ext6 = pd.read_csv("data/ext6_treatment_groups.csv", index_col=0)
+ext1 = pd.read_csv("ext1_no_trend.csv", index_col=0)
+ext2 = pd.read_csv("ext2_placebo.csv", index_col=0)
+ext6 = pd.read_csv("ext6_treatment_groups.csv", index_col=0)
 
 rows = [("Main result (paper)", ext1.loc[outcome].iloc[0], ext1.loc[outcome].iloc[1])]
 if "Without the trend control" in specs:
@@ -69,7 +69,7 @@ with col2:
 st.header("The main regression table")
 sample = st.radio("Sample", ["Railroads", "Industrials and utilities (falsification test)"],
                   horizontal=True)
-t4 = pd.read_csv("data/table4_replication.csv", header=[0, 1], index_col=0)
+t4 = pd.read_csv("table4_replication.csv", header=[0, 1], index_col=0)
 t4.index = [i if str(i).strip() else "" for i in t4.index]
 key = "Railroads" if sample == "Railroads" else "Industrials and utilities"
 show = t4[key]
@@ -81,7 +81,7 @@ st.caption("Standard errors in brackets. ** and *** mean significant at 5% and 1
 
 # ---------- Descriptives ----------
 st.header("Were the two groups of railroads similar before?")
-t2 = pd.read_csv("data/table2_summary_1913.csv", index_col=0)
+t2 = pd.read_csv("table2_summary_1913.csv", index_col=0)
 var = st.selectbox("Characteristic in 1913", t2.index)
 r = t2.loc[var]
 c1, c2, c3 = st.columns(3)
